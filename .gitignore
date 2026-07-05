@@ -1,0 +1,8 @@
+# Runtime user data (created automatically by app.py on first run)
+data/
+evidence/
+exports/
+
+__pycache__/
+*.pyc
+.DS_Store

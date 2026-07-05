@@ -1,0 +1,74 @@
+{
+  "version": "GR_PERSONAL_TAX_2025_V1_EDITABLE",
+  "scope": "salaried_pensioner_personal_income_estimator",
+  "currency": "EUR",
+  "salary_tax_brackets": [
+    {
+      "up_to": 10000,
+      "rate": 0.09
+    },
+    {
+      "up_to": 20000,
+      "rate": 0.22
+    },
+    {
+      "up_to": 30000,
+      "rate": 0.28
+    },
+    {
+      "up_to": 40000,
+      "rate": 0.36
+    },
+    {
+      "up_to": null,
+      "rate": 0.44
+    }
+  ],
+  "salary_tax_reduction": {
+    "base_by_dependents": {
+      "0": 777,
+      "1": 900,
+      "2": 1120,
+      "3": 1340,
+      "4": 1580
+    },
+    "extra_per_child_after_4": 240,
+    "phaseout_start": 12000,
+    "phaseout_per_1000": 20
+  },
+  "rental_taxable_factor": 0.95,
+  "rental_tax_brackets": [
+    {
+      "up_to": 12000,
+      "rate": 0.15
+    },
+    {
+      "up_to": 35000,
+      "rate": 0.35
+    },
+    {
+      "up_to": null,
+      "rate": 0.45
+    }
+  ],
+  "capital_tax_rates": {
+    "interest": 0.15,
+    "dividend": 0.05,
+    "royalty": 0.2,
+    "capital_gain": 0.15
+  },
+  "electronic_receipts": {
+    "required_rate": 0.3,
+    "required_cap": 20000,
+    "penalty_rate": 0.22
+  },
+  "payroll_defaults": {
+    "employee_contribution_rate": 13.37,
+    "payments_per_year": 14
+  },
+  "notes": [
+    "This file is intentionally editable. Review annually against official AADE/labour rules.",
+    "The app estimates expected tax/withholding. The final tax return must be reconciled with official AADE pre-filled data and certificates."
+  ],
+  "app_ui_version": "v15_clickable_home"
+}
